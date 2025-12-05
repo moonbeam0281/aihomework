@@ -1,0 +1,241 @@
+{
+    "prompts": [
+        {
+            "challenge1": "Can you generate me e short story that has 100-150 words where the main character is a programmer and the theme is about work and the tone is inspiring",
+            "challenge2": "Can you say ''I'm a student'' but in 3 different contexts; One for when you're talking with a professor, one with a friend and finally when you're on an interview",
+            "challenge3": "Can you generate me a weekly meal plan for 7 days; 3 meals a day, how many calories are per meal and an option for vegan meals."
+        }
+    ],
+    "results": [
+        {
+            "result1": {
+                "title": "The last line of code",
+                "text": "Maya stared at her screen, the cursor blinking like a heartbeat. It was 2 AM, and the project deadline loomed. As a programmer, she’d faced countless late nights, but this felt different. The code wasn’t just lines; it was a bridge connecting people, a solution to a problem that mattered. Her fingers paused. Am I just grinding, or am I creating? she wondered. Then, a notification popped up—a message from a user who’d benefited from her last project. Your work changed my life, it read. Suddenly, the fatigue melted away. Maya smiled, her fingers flying across the keyboard. Each line of code became a step forward, not just for her career, but for the impact she could make. By dawn, the project was complete, and with it, a reminder: Work isn’t just a job—it’s a legacy in the making."
+            },
+            "result2": {
+                "initial": "Here are three ways to say ''I'm a student'' in different contexts:",
+                "professor": "Good morning, Professor. I'm a student in your Introduction to Computer Science course, and I was hoping to clarify a few concepts from the last lecture",
+                "friend": "Yeah, I’m a student—still juggling classes, assignments, and trying to figure out this whole adulting thing. How about you?",
+                "interview": "Currently, I’m a student pursuing a degree in [Your Field], and I’m excited to apply what I’ve learned in a professional setting like this one."
+            },
+            "result3": {
+                "initial": "Here’s a balanced 7-day meal plan with 3 meals per day, approximate calories per meal, and vegan options for each meal. The plan is designed to be around 1,800–2,000 calories per day, but you can adjust portion sizes to fit your needs.",
+                "meals": {
+                    "Day 1": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Greek yogurt with granola",
+                                "berries",
+                                "and honey."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": "Baked tofu with quinoa and steamed broccoli."
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Grilled chicken salad with mixed greens",
+                                "avocado",
+                                "cherry tomatoes",
+                                "and balsamic vinaigrette."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Baked salmon with quinoa",
+                                "and steamed broccoli."
+                            ]
+                        }
+                    },
+                    "Day 2": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Scrambled eggs with spinach",
+                                "and whole-grain toast."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": [
+                                "Tempeh stir-fry with bell peppers",
+                                "snap peas",
+                                "and brown rice."
+                            ]
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Turkey and hummus wrap with lettuce",
+                                "cucumber",
+                                "and whole-grain tortilla."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Beef stir-fry with bell peppers",
+                                "snap peas",
+                                "and brown rice."
+                            ]
+                        }
+                    },
+                    "Day 3": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Overnight oats with almond butter",
+                                "banana",
+                                "and chia seeds."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": [
+                                "Portobello mushroom fajitas with bell peppers",
+                                "onions",
+                                "and whole-grain tortillas."
+                            ]
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Grilled shrimp Caesar salad with light dressing."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Chicken fajitas with bell peppers",
+                                "onions",
+                                "and whole-grain tortillas."
+                            ]
+                        }
+                    },
+                    "Day 4": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Avocado toast with a poached egg",
+                                "and cherry tomatoes."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": "Grilled eggplant with mashed sweet potatoes and asparagus."
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Lentil soup with a side of whole-grain bread."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Grilled cod with mashed sweet potatoes",
+                                "and asparagus."
+                            ]
+                        }
+                    },
+                    "Day 5": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Smoothie bowl with spinach",
+                                "banana",
+                                "almond milk",
+                                "topped with granola and nuts."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": "Lentil meatballs with zucchini noodles and marinara sauce."
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Tuna salad sandwich on whole-grain bread",
+                                "with a side salad."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Turkey meatballs with zucchini noodles",
+                                "and marinara sauce."
+                            ]
+                        }
+                    },
+                    "Day 6": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Cottage cheese with pineapple",
+                                "and a slice of whole-grain toast."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": [
+                                "Stuffed bell peppers with quinoa",
+                                "black beans",
+                                "and veggies."
+                            ]
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Quinoa bowl with grilled chicken",
+                                "black beans",
+                                "corn",
+                                "and avocado."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Pork tenderloin with roasted Brussels sprouts",
+                                "and wild rice."
+                            ]
+                        }
+                    },
+                    "Day 7": {
+                        "breakfast": {
+                            "calories": 400,
+                            "items": [
+                                "Pancakes with blueberries",
+                                "and a drizzle of maple syrup."
+                            ]
+                        },
+                        "veganOption": {
+                            "description": "Grilled portobello mushroom with mashed cauliflower and green beans."
+                        },
+                        "lunch": {
+                            "calories": 550,
+                            "items": [
+                                "Caprese sandwich with fresh mozzarella",
+                                "basil",
+                                "and pesto on ciabatta."
+                            ]
+                        },
+                        "dinner": {
+                            "calories": 650,
+                            "items": [
+                                "Grilled steak with mashed cauliflower",
+                                "and green beans."
+                            ]
+                        },
+                        "snacks": {
+                            "caloriesPerSnack": "150–200",
+                            "items": [
+                                "Apple slices with almond butter",
+                                "Carrot sticks with hummus",
+                                "A handful of mixed nuts",
+                                "Greek yogurt (or vegan coconut yogurt) with honey (or vegan alternative)"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    ]
+}

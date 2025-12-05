@@ -1,0 +1,91 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Whole page wrapper */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  /* centers headings by default */
+}
+
+/* Main title */
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Shared section styling */
+.section {
+  margin-top: 2.5rem;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+/* Prompts list (center block, left text) */
+.prompts-list {
+  display: inline-block;
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Story */
+.story-title {
+  margin-top: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.story-text {
+  max-width: 70ch;
+  margin: 1rem auto;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* Generic paragraph blocks */
+.paragraph {
+  max-width: 70ch;
+  margin: 1rem auto;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* UL with left alignment but centered block */
+.plain-list {
+  list-style: none;
+  padding: 0;
+  display: inline-block;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* Meal plan layout */
+.meal-list {
+  margin-top: 1rem;
+}
+
+/* Each meal card */
+.meal-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 600px;
+  text-align: left;
+  background: #ffffff18;
+}
+
+.meal-day {
+  text-align: center;
+  margin-bottom: 0.6rem;
+}

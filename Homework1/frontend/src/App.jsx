@@ -67,7 +67,9 @@ function App() {
           <p className="paragraph">{result2.initial}</p>
           <ul className="plain-list">
             <li><strong>Professor:</strong> {result2.professor}</li>
+            <hr />
             <li><strong>Friend:</strong> {result2.friend}</li>
+            <hr />
             <li><strong>Interview:</strong> {result2.interview}</li>
           </ul>
         </section>

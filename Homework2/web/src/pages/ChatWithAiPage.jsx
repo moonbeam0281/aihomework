@@ -46,7 +46,7 @@ export default function ChatWithAiPage() {
 
             <form onSubmit={handleSend} className="chat-form">
                 <textarea
-                    rows="4"
+                    rows="6"
                     value={prompt}
                     onChange={e => setPrompt(e.target.value)}
                     placeholder="Type your question for the AI..."

@@ -32,6 +32,8 @@ export default function Header() {
                     {token && (
                         <>
                             <Link to="/chat">Chat with AI</Link>
+                            <Link to="/chat/books">Chat about books</Link>
+                            <Link to="/library">Library</Link>
                             <span className="user-label">Hello {user?.name || "User"}</span>
                             <button onClick={handleLogout} className="btn-ghost">Logout</button>
                         </>

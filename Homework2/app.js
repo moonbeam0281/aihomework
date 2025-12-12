@@ -4,8 +4,9 @@ import cors from "cors";
 import { connectDb } from "./pkg/db/dbConfig.js";
 import { login, signup } from "./handlers/authHandler.js";
 import { expressjwt } from "express-jwt";
-import { handleChatRequest } from "./AISystem/aiControler.js"
+import { handleChatBooksRequest, handleChatRequest } from "./AISystem/aiControler.js"
 import { logger } from "./middleware/logger.js";
+import { createMultipleBooks, createSingleBook, deleteBookHandler, getAllBooksHandler } from "./handlers/bookHandler.js";
 
 dotenv.config();
 
@@ -39,9 +40,16 @@ app.get("/api/me", (req, res) => {
 });
 
 app.post("/api/chatai", handleChatRequest);
+app.post("/api/chatai/books", handleChatBooksRequest);
 
 app.post("/api/auth/login", login);
 app.post("/api/auth/signup", signup);
+
+app.post("/api/book", createSingleBook);
+app.post("/api/books", createMultipleBooks);
+
+app.get("/api/books", getAllBooksHandler);
+app.delete("/api/books/:id", deleteBookHandler);
 
 const port = process.env.PORT || 5000;
 

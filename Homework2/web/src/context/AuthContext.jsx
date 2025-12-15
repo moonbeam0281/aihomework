@@ -55,6 +55,11 @@ export function AuthProvider({ children }) {
 
         const data = await res.json();
 
+        if(res.status === "blocked")
+        {
+            throw new Error(data.error);
+        }
+
         if (!res.ok || data.status !== "ok") {
             throw new Error(data.error || "Login failed");
         }

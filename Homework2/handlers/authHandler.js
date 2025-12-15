@@ -32,6 +32,12 @@ export const login = async (req, res) => {
         if(!user)
             return res.status(400).json({status: "bad", error: "That user doesn't exist"});
 
+        console.log(`User banned status: ${user.isBanned}`);
+        if(user.isBanned == true)
+        {
+            return res.status(401).json({status: "blocked", error:"You are banned from this website."});
+        }
+
         const isPassMatch = await comparePass(user, password);
 
         if(!isPassMatch)

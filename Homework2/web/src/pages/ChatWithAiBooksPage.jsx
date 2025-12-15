@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useAuth } from "../context/AuthContext";
 
 export default function ChatWithAiBooksPage() {
-    const { token, API_URL } = useAuth();
+    const { token, user, API_URL } = useAuth();
     const [prompt, setPrompt] = useState("");
     const [response, setResponse] = useState("");
     const [error, setError] = useState("");
@@ -40,6 +40,12 @@ export default function ChatWithAiBooksPage() {
         finally {
             setLoading(false);
         }
+    }
+
+    if (user.role === "admin") {
+        return (<>
+            <h2>You are admin and can't use this chat.</h2>
+        </>);
     }
 
     return (
